@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Halimeh Amiri
 
-<!--
-**sydhhlymh116-cpu/sydhhlymh116-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student
+🌱 Web Development Learner
+🎨 Creative Artist & Fashion Designer
 
-Here are some ideas to get you started:
+## My Skills
+- HTML
+- CSS
+- JavaScript
+- Web Design
+- Art & Fashion Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Goals
+- Create beautiful websites
+- Improve my coding skills
+- Develop creative projects
+- Share my work on GitHub
+
+## About Me
+I love technology, creativity, art, and learning new things.
+
+📍 Borazjan, Bushehr, Iran
+
+✨ Creativity is my inspiration!
