@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101317" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="نُوا؛ انتخاب هوشمندانه لوازم خانگی با طراحی زیبا، فناوری روز و تجربه خرید آسان." />
+    <title>نُوا | خانه‌ای هوشمندتر، زندگی زیباتر</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <span class="pulse"></span><span>آینده‌ای زیباتر برای خانه، همین‌جاست</span>
+      <a href="#deals">پیشنهادهای ویژه این هفته <b>↗</b></a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="صفحه اصلی نُوا">
+        <span class="brand-mark">N</span><span>NOVA<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="desktop-nav" aria-label="منوی اصلی">
+        <a class="active" href="#">خانه</a><a href="#shop">فروشگاه</a>
+        <a href="#categories">دسته‌بندی‌ها</a><a href="#brands">برندها</a>
+        <a href="#deals">تخفیف‌ها <i>جدید</i></a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-wrap">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="جست‌وجوی محصولات..." autocomplete="off" />
+          <div id="searchSuggestions" class="suggestions"></div>
+        </label>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="تغییر حالت روشن و تاریک" aria-pressed="false">
+          <span class="theme-icon" id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">حالت تاریک</span>
+        </button>
+        <button class="ripple-toggle" id="rippleToggle" type="button" aria-pressed="true" aria-label="خاموش یا روشن کردن افکت ریپل"><span>◉</span><span id="rippleLabel">ریپل روشن</span></button>
+        <button class="icon-btn notification-trigger" id="notificationHeader" type="button" aria-label="اعلان‌ها">♢<span class="tiny-count" id="notificationCount">۰</span></button>
+        <button class="icon-btn" id="wishlistHeader" aria-label="علاقه‌مندی‌ها">♡<span class="tiny-count" id="wishCount">۰</span></button>
+        <button class="icon-btn cart-trigger" id="cartHeader" aria-label="سبد خرید">♧<span class="tiny-count" id="cartCount">۰</span></button>
+        <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="منوی موبایل">
+        <a href="#">خانه</a><a href="#shop">فروشگاه</a><a href="#categories">دسته‌بندی‌ها</a><a href="#brands">برندها</a><a href="#deals">پیشنهادها</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> هوشمندی در تمام جزئیات</div>
+          <h1>خانه‌ات را ارتقا بده؛<br /><em>زندگی‌ات را زیباتر کن.</em></h1>
+          <p>لوازم خانگی هوشمند با طراحی چشم‌نواز؛ برای خانه‌ای که با سبک زندگی امروز و فردای تو هماهنگ است.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#shop">مشاهده محصولات <span>↗</span></a>
+            <a class="text-link" href="#experience">کشف تجربه هوشمند <span>←</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-avatars"><span>م</span><span>س</span><span>آ</span><b>+</b></div>
+            <div><strong>انتخاب آگاهانه</strong><small>برای خانه‌های ایرانی</small></div>
+            <div class="proof-divider"></div>
+            <div><strong>ضمانت</strong><small>مطابق شرایط هر محصول</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-glow"></div>
+          <div class="hero-tag tag-top"><span class="tag-icon">✦</span><span><b>خنک‌کنندگی هوشمند</b><small>تنظیم دما با فناوری هوشمند</small></span></div>
+          <div class="fridge-stage" id="fridgeStage">
+            <div class="fridge-shadow"></div>
+            <div class="fridge">
+              <div class="fridge-top"><span class="fridge-screen">NOVA <small>۳°</small></span><span class="fridge-handle"></span></div>
+              <div class="fridge-bottom"><span class="fridge-handle"></span><span class="fridge-badge">N</span></div>
+              <div class="fridge-side"></div>
+            </div>
+            <div class="fridge-floor"></div>
+          </div>
+          <button class="door-control" id="doorControl" type="button"><span>↻</span> نمایش فضای یخچال</button>
+          <div class="hero-tag tag-bottom"><span class="tag-icon blue">◉</span><span><b>رده انرژی A</b><small>مصرف بهینه، انتخابی هوشمندانه</small></span></div>
+          <div class="floating-chip chip-one">۰۱ <span>طراحی</span></div>
+          <div class="floating-chip chip-two">۰۲ <span>هوشمندی</span></div>
+        </div>
+        <div class="hero-bottom"><span>برای کشف بیشتر اسکرول کن</span><span class="scroll-line"></span><span>۰۱ / ۰۴</span></div>
+      </section>
+
+      <section class="trust-strip">
+        <span>همراه با آسودگی خیال تو</span>
+        <div><b>◎</b> ارسال رایگان خریدهای منتخب</div>
+        <div><b>↺</b> امکان بازگشت آسان</div>
+        <div><b>✧</b> نصب تخصصی</div>
+        <div><b>⌁</b> پرداخت امن</div>
+      </section>
+
+      <section class="section categories-section" id="categories">
+        <div class="section-heading">
+          <div><div class="eyebrow dark"><span class="eyebrow-line"></span> دنیای نُوا را کشف کن</div><h2>برای هر گوشه خانه،<br /><em>یک انتخاب تازه.</em></h2></div>
+          <a class="text-link dark-link" href="#shop">مشاهده همه دسته‌ها ↗</a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card cat-large" href="#shop" data-category="Refrigerators">
+            <img src="/resources/refrigerator.svg" alt="تصویر گرافیکی یخچال مدرن" loading="lazy" />
+            <span class="cat-number">۰۱ / آشپزخانه</span><span class="cat-info"><b>تازگی در هر لحظه</b><small>یخچال و فریزر</small></span><span class="cat-arrow">↗</span>
+          </a>
+          <a class="category-card" href="#shop" data-category="Laundry">
+            <img src="/resources/washing-machine.svg" alt="تصویر گرافیکی ماشین لباسشویی" loading="lazy" />
+            <span class="cat-number">۰۲ / شست‌وشو</span><span class="cat-info"><b>مراقبت در هر چرخه</b><small>ماشین لباسشویی</small></span><span class="cat-arrow">↗</span>
+          </a>
+          <a class="category-card" href="#shop" data-category="Floorcare">
+            <img src="/resources/vacuum.svg" alt="تصویر گرافیکی جاروبرقی" loading="lazy" />
+            <span class="cat-number">۰۳ / نظافت</span><span class="cat-info"><b>تمیزی هوشمندانه</b><small>جاروبرقی و جارو شارژی</small></span><span class="cat-arrow">↗</span>
+          </a>
+          <a class="category-card" href="#shop" data-category="Climate">
+            <img src="/resources/air-conditioner.svg" alt="تصویر گرافیکی کولر گازی" loading="lazy" />
+            <span class="cat-number">۰۴ / تهویه</span><span class="cat-info"><b>هوایی همیشه دلپذیر</b><small>کولر و تهویه مطبوع</small></span><span class="cat-arrow">↗</span>
+          </a>
+          <a class="category-card" href="#shop" data-category="Kitchen">
+            <img src="/resources/kitchen.svg" alt="تصویر گرافیکی آشپزخانه مدرن" loading="lazy" />
+            <span class="cat-number">۰۵ / آشپزی</span><span class="cat-info"><b>جایی برای خلاقیت</b><small>لوازم برقی آشپزخانه</small></span><span class="cat-arrow">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section products-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark"><span class="eyebrow-line"></span> انتخاب‌های ویژه نُوا</div>
+            <h2>زیبایی در کنار <em>کارایی.</em></h2>
+            <p class="section-sub">فناوری‌ای که هوشمندانه کار می‌کند و طراحی‌ای که هر روز از دیدنش لذت می‌بری.<span class="currency-note">قیمت‌های نمونه به تومان نمایش داده شده‌اند؛ پیش از ثبت سفارش، مبلغ و موجودی نهایی را بررسی کن.</span></p>
+          </div>
+          <a class="text-link dark-link" href="#shop">دیدن همه محصولات ↗</a>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-tabs" id="filterTabs">
+            <button class="filter-tab active" data-filter="All">همه محصولات <span>۰۸</span></button>
+            <button class="filter-tab" data-filter="Kitchen">آشپزخانه</button>
+            <button class="filter-tab" data-filter="Laundry">شست‌وشو</button>
+            <button class="filter-tab" data-filter="Floorcare">نظافت</button>
+            <button class="filter-tab" data-filter="Climate">تهویه</button>
+          </div>
+          <select id="sortSelect" aria-label="مرتب‌سازی محصولات">
+            <option value="featured">منتخب نُوا</option><option value="low">قیمت: از کم به زیاد</option>
+            <option value="high">قیمت: از زیاد به کم</option><option value="rating">بالاترین امتیاز</option>
+          </select>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="center-action"><button class="btn btn-outline" id="showMore" type="button">نمایش مجموعه منتخب <span>↗</span></button></div>
+      </section>
+
+      <section class="feature-banner" id="experience">
+        <div class="feature-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> خانه‌ای هماهنگ‌تر با تو</div>
+          <h2>خانه تو،<br /><em>یک قدم جلوتر.</em></h2>
+          <p>با اکوسیستم هوشمند نُوا آشنا شو؛ دستگاه‌هایی که با عادت‌های تو هماهنگ می‌شوند و برای لحظه‌های مهم‌تر وقت بیشتری می‌سازند.</p>
+          <a class="btn btn-light" href="#smart">زندگی هوشمند را ببین <span>↗</span></a>
+          <div class="feature-stats">
+            <div><b>۳۰٪</b><small>مصرف انرژی کمتر*</small></div><div><b>۲۴/۷</b><small>آسایش پیوسته</small></div><div><b>۱ اپ</b><small>کنترل یکپارچه</small></div>
+          </div>
+        </div>
+        <div class="feature-art">
+          <div class="smart-ring ring-a"></div><div class="smart-ring ring-b"></div>
+          <div class="smart-device">
+            <div class="device-screen">
+              <span class="device-time">۰۹:۴۱</span><span class="device-weather">☼ <b>۲۲°</b></span>
+              <div class="device-home">صبح بخیر،<br /><strong>دوست من.</strong></div>
+              <div class="device-controls">
+                <span>◉<small>تهویه</small><b>۲۲°</b></span><span>⌂<small>روشنایی</small><b>روشن</b></span><span>♧<small>انرژی</small><b>بهینه</b></span>
+              </div>
+            </div>
+          </div>
+          <div class="feature-float float-a">✦ &nbsp; خانه‌ای متصل و هوشمند</div><div class="feature-float float-b">● &nbsp; همه‌چیز در بهترین حالت</div>
+        </div>
+      </section>
+
+      <section class="section deal-section" id="deals">
+        <div class="deal-card">
+          <div class="deal-copy">
+            <div class="eyebrow dark"><span class="eyebrow-line"></span> پیشنهاد محدود نُوا</div>
+            <h2>برای خانه‌ات<br /><em>اتفاق بهتری بساز.</em></h2>
+            <p>تا ۲۵٪ تخفیف برای گروهی از لوازم منتخب خانه. یک تغییر کوچک می‌تواند تفاوت بزرگی بسازد.</p>
+            <a href="#shop" class="btn btn-dark">مشاهده پیشنهادها <span>↗</span></a>
+            <small>پیشنهادها تا پایان موجودی قابل استفاده‌اند. شرایط فروش را بررسی کن.</small>
+          </div>
+          <div class="deal-product">
+            <div class="deal-circle"></div>
+            <img src="/resources/washing-machine.svg" alt="تصویر گرافیکی ماشین لباسشویی منتخب" loading="lazy" />
+            <span class="deal-sticker">تا<br /><b>۲۵٪</b><br />تخفیف</span><span class="deal-caption">منتخب‌های کاربردی / ۲۰۲۶</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section smart-section" id="smart">
+        <div class="section-heading">
+          <div><div class="eyebrow dark"><span class="eyebrow-line"></span> برای زندگی فردا</div><h2>جزئیات کوچک،<br /><em>تفاوت‌های بزرگ.</em></h2></div>
+          <p class="section-sub">نوآوری یعنی ساده‌تر شدن کارهای روزمره؛ نه اضافه شدن پیچیدگی‌های بیشتر.</p>
+        </div>
+        <div class="experience-grid">
+          <article class="experience-card exp-blue">
+            <div class="exp-top"><span>۰۱ / تهویه</span><span>↗</span></div><div class="airflow"><i></i><i></i><i></i><i></i></div>
+            <div class="exp-content">
+              <h3>تفاوت را احساس کن.</h3><p>تهویه‌ای کم‌صدا که دمای دلخواه تو را پیدا می‌کند.</p>
+              <button class="mini-link" data-demo="air" type="button">تنظیم دما <span>↗</span></button>
+              <div class="temp-control"><button id="tempDown" type="button" aria-label="کاهش دما">−</button><b id="tempValue">۲۲°</b><button id="tempUp" type="button" aria-label="افزایش دما">+</button><small>دمای اتاق</small></div>
+            </div>
+          </article>
+          <article class="experience-card exp-cream">
+            <div class="exp-top"><span>۰۲ / قهوه</span><span>↗</span></div>
+            <div class="coffee-visual">
+              <div class="coffee-machine"><div class="coffee-top"></div><div class="coffee-body"><span class="coffee-display">NOVA / BREW</span><span class="coffee-spout"></span></div><div class="coffee-cup"><i id="coffeeStream"></i><span></span></div><div class="steam">〰 〰</div></div>
+            </div>
+            <div class="exp-content"><h3>صبح‌ها را برای خودت بساز.</h3><p>لحظه‌ای شبیه کافه، با یک لمس ساده در خانه تو.</p><button class="mini-link" id="brewButton" type="button">آماده‌کردن قهوه <span>↗</span></button></div>
+          </article>
+          <article class="experience-card exp-dark">
+            <div class="exp-top"><span>۰۳ / نظافت</span><span>↗</span></div>
+            <div class="vacuum-visual"><div class="vacuum-body"><div class="vacuum-head"></div><div class="vacuum-tube"></div><div class="vacuum-base"></div></div><div class="dust dust-1"></div><div class="dust dust-2"></div><div class="clean-line"></div></div>
+            <div class="exp-content"><h3>زحمت کمتر، وقت بیشتر.</h3><p>قدرت نظافت هوشمند برای رسیدن به گوشه‌های دور از دسترس.</p><button class="mini-link" id="cleanButton" type="button">نمایش عملکرد <span>↗</span></button></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="brand-section" id="brands">
+        <div class="eyebrow"><span class="eyebrow-line"></span> همراهان خوش‌نام</div><h2>در کنار برندهای معتبر.</h2>
+        <div class="brand-logos"><span>ＢＯＳＣＨ</span><span>SIEMENS</span><span>Samsung</span><span>LG</span><span>Electrolux</span><span>dyson</span></div>
+      </section>
+
+      <section class="section testimonial-section">
+        <div class="testimonial-head"><div class="eyebrow dark"><span class="eyebrow-line"></span> تجربه خرید نُوا</div><h2>به تجربه دیگران<br /><em>گوش کن.</em></h2></div>
+        <div class="testimonial-card">
+          <div class="quote-mark">“</div><div class="stars">★★★★★</div>
+          <blockquote>«توضیحات محصولات و مقایسه گزینه‌ها کمک کرد با خیال راحت‌تری انتخاب کنم. دنبال وسیله‌ای بودم که هم کاربردی باشد و هم با فضای خانه هماهنگ شود.»</blockquote>
+          <div class="reviewer"><div class="review-avatar">ن م</div><div><b>نگار م.</b><small>نمونه نمایشی · تهران</small></div><span>★★★★★ <small>۵٫۰</small></span></div>
+          <div class="review-controls"><button id="reviewPrev" aria-label="نظر قبلی" type="button">→</button><span>۰۱ <i>/</i> ۰۳</span><button id="reviewNext" aria-label="نظر بعدی" type="button">←</button></div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> خبرهای خوب نُوا</div>
+          <h2>کمی الهام،<br /><em>مستقیم برای تو.</em></h2>
+          <p>محصولات تازه، راهنمای خرید و پیشنهادهای ویژه اعضا؛ فقط خبرهای مفید و دوست‌داشتنی.</p>
+        </div>
+        <form id="newsletterForm">
+          <label for="emailInput">نشانی ایمیل تو</label>
+          <div class="email-field"><input id="emailInput" type="email" placeholder="you@example.com" required /><button type="submit" aria-label="ثبت ایمیل">↗</button></div>
+          <small id="newsletterMessage">با ثبت ایمیل، با سیاست حفظ حریم خصوصی موافقت می‌کنی.</small>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="#"><span class="brand-mark">N</span><span>NOVA<span class="brand-dot">.</span></span></a>
+          <p>فناوری هوشمند؛<br />برای زندگی زیباتر.</p>
+          <div class="socials"><a href="#" aria-label="اینستاگرام">ig</a><a href="#" aria-label="پینترست">p</a><a href="#" aria-label="فیسبوک">f</a><a href="#" aria-label="یوتیوب">▶</a></div>
+        </div>
+        <div class="footer-col"><b>دسترسی سریع</b><a href="#shop">همه محصولات</a><a href="#categories">دسته‌بندی‌ها</a><a href="#brands">برندها</a><a href="#deals">پیشنهادهای ویژه</a></div>
+        <div class="footer-col"><b>راهنمای مشتریان</b><a href="#">ارسال و بازگشت کالا</a><a href="#">گارانتی</a><a href="#">پشتیبانی محصول</a><a href="#">تماس با ما</a></div>
+        <div class="footer-col"><b>درباره نُوا</b><a href="#">داستان ما</a><a href="#">مسئولیت اجتماعی</a><a href="#">فرصت‌های همکاری</a><a href="#">مجله نُوا</a></div>
+        <div class="footer-contact"><b>مدیریت و اطلاعات فروشگاه</b><strong class="owner-name">سیده حلیمه امیری</strong><span>استان بوشهر، شهر برازجان</span><span>برای راهنمای خرید و پیگیری سفارش، از راه‌های ارتباطی رسمی فروشگاه استفاده کن.</span><div class="payment">نسخه نمایشی · درگاه پرداخت بانکی هنوز متصل نشده است</div></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© ۲۰۲۶ نُوا هوم. تمامی حقوق محفوظ است.</span><div><a href="#">حریم خصوصی</a><a href="#">شرایط استفاده</a><a href="#">کوکی‌ها</a></div><span>برای زندگی بهتر ✦</span>
+      </div>
+    </footer>
+
+    <aside class="notification-panel" id="notificationPanel" aria-label="مرکز اعلان‌ها">
+      <div class="notification-head">
+        <div><small>به‌روزرسانی‌های نُوا</small><h3>اعلان‌ها</h3></div>
+        <button id="closeNotifications" type="button" aria-label="بستن اعلان‌ها">×</button>
+      </div>
+      <div class="notification-actions">
+        <button id="markAllNotifications" type="button">خواندن همه</button>
+        <button id="enableBrowserNotifications" type="button">فعال‌سازی اعلان مرورگر</button>
+      </div>
+      <div id="notificationItems" class="notification-items"></div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="سبد خرید">
+      <div class="drawer-head"><div><small>انتخاب‌های تو</small><h3>سبد خرید <span id="drawerCount">(۰)</span></h3></div><button class="close-drawer" id="closeCart" aria-label="بستن سبد خرید" type="button">×</button></div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-state"><span>♧</span><h4>سبد خریدت منتظر انتخاب توست.</h4><p>محصولی انتخاب کن تا خانه‌ات زیباتر شود.</p><a href="#shop" id="continueShopping">مشاهده محصولات ↗</a></div>
+      </div>
+      <div class="cart-summary" id="cartSummary">
+        <div><span>جمع جزء</span><b id="cartSubtotal">۰ تومان</b></div><small>هزینه ارسال هنگام نهایی‌کردن سفارش نمایش داده می‌شود.</small>
+        <button class="btn btn-dark checkout-btn" id="checkoutButton" type="button">ادامه برای پرداخت <span>↗</span></button>
+        <small class="secure-note">⌑ پرداخت امن · ارسال رایگان برای سفارش‌های منتخب</small>
+      </div>
+    </aside>
+
+    <div class="modal" id="quickModal" role="dialog" aria-modal="true" aria-label="نمای سریع محصول">
+      <button class="modal-close" id="closeModal" type="button" aria-label="بستن">×</button><div id="modalContent"></div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="site-note" aria-live="polite">نسخه نمایشی فروشگاه · قیمت‌ها و مشخصات نمونه‌اند · ثبت سفارش و پرداخت واقعی فعال نیست.</div>
+    <script defer src="/script.js"></script>
+  </body>
+</html>
