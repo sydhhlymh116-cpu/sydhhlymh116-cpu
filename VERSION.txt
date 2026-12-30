@@ -1,0 +1,4 @@
+NOVA HOME STORE
+Version: v1.0.0
+Release date: 2026-12-30
+Live store: https://nova-home-store-s72wjq.v2.appdeploy.ai/
