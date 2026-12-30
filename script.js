@@ -1,12 +1,12 @@
 const products = [
-  { id: 1, name: 'یخچال فریزر درب فرانسوی نُوا', category: 'Kitchen', type: 'یخچال و فریزر', price: 189900000, old: 219900000, rating: 4.9, reviews: 128, badge: 'پرفروش', image: '/resources/refrigerator.svg', desc: 'فضای نگهداری هوشمند، کنترل دمای چندگانه و طراحی مینیمال برای آشپزخانه‌ای مدرن.' },
-  { id: 2, name: 'ماشین لباسشویی پیورواش ۹ کیلویی', category: 'Laundry', type: 'ماشین لباسشویی', price: 84900000, old: 99900000, rating: 4.8, reviews: 86, badge: '۱۵٪ تخفیف', image: '/resources/washing-machine.svg', desc: 'مراقبت ملایم از پارچه‌ها همراه با شست‌وشوی قدرتمند و برنامه‌های هوشمند.' },
-  { id: 3, name: 'جارو شارژی ایر‌فلو پرو', category: 'Floorcare', type: 'جاروبرقی و نظافت', price: 52900000, old: 59900000, rating: 4.9, reviews: 214, badge: 'امتیاز برتر', image: '/resources/vacuum.svg', desc: 'سبک، قدرتمند و دقیق؛ مکش هوشمند برای نظافتی آسان در هر روز.' },
-  { id: 4, name: 'کولر گازی بریز اسمارت ۱۲ هزار', category: 'Climate', type: 'تهویه مطبوع', price: 109900000, old: 124900000, rating: 4.7, reviews: 63, badge: 'جدید', image: '/resources/air-conditioner.svg', desc: 'آرامش کم‌صدا با کنترل هوشمند و مصرف انرژی بهینه.' },
-  { id: 5, name: 'اسپرسوساز استودیو', category: 'Kitchen', type: 'قهوه‌ساز و اسپرسوساز', price: 67900000, old: 74900000, rating: 4.9, reviews: 172, badge: 'انتخاب ویژه', image: '/resources/espresso-machine.svg', desc: 'قهوه‌ای باکیفیت در خانه؛ با کنترل ساده و عصاره‌گیری دقیق.' },
-  { id: 6, name: 'ماشین ظرفشویی کلین‌لاین', category: 'Kitchen', type: 'ماشین ظرفشویی', price: 79900000, old: 89900000, rating: 4.8, reviews: 95, badge: '۱۱٪ تخفیف', image: '/resources/dishwasher.svg', desc: 'همراهی بی‌صدا برای آشپزخانه با چرخه‌های هوشمند و مصرف بهینه آب.' },
-  { id: 7, name: 'تلویزیون هوشمند ویژن OLED ۶۵ اینچ', category: 'Smart home', type: 'تلویزیون', price: 159900000, old: 179900000, rating: 4.8, reviews: 118, badge: 'محدود', image: '/resources/television.svg', desc: 'رنگ‌های زنده، کنتراست سینمایی و تجربه‌ای هوشمند برای تماشای فیلم.' },
-  { id: 8, name: 'فر برقی بخارپز پرسیژن', category: 'Kitchen', type: 'فر و مایکروویو', price: 119900000, old: 139900000, rating: 4.7, reviews: 54, badge: 'جدید', image: '/resources/steam-oven.svg', desc: 'فناوری پخت چندمنظوره برای آماده‌کردن غذاهای خوش‌طعم و سالم.' },
+  { id: 1, name: 'یخچال فریزر درب فرانسوی نُوا', category: 'Kitchen', type: 'یخچال و فریزر', price: 189900000, old: 219900000, rating: 4.9, reviews: 128, badge: 'پرفروش', image: 'resources/refrigerator.svg', desc: 'فضای نگهداری هوشمند، کنترل دمای چندگانه و طراحی مینیمال برای آشپزخانه‌ای مدرن.' },
+  { id: 2, name: 'ماشین لباسشویی پیورواش ۹ کیلویی', category: 'Laundry', type: 'ماشین لباسشویی', price: 84900000, old: 99900000, rating: 4.8, reviews: 86, badge: '۱۵٪ تخفیف', image: 'resources/washing-machine.svg', desc: 'مراقبت ملایم از پارچه‌ها همراه با شست‌وشوی قدرتمند و برنامه‌های هوشمند.' },
+  { id: 3, name: 'جارو شارژی ایر‌فلو پرو', category: 'Floorcare', type: 'جاروبرقی و نظافت', price: 52900000, old: 59900000, rating: 4.9, reviews: 214, badge: 'امتیاز برتر', image: 'resources/vacuum.svg', desc: 'سبک، قدرتمند و دقیق؛ مکش هوشمند برای نظافتی آسان در هر روز.' },
+  { id: 4, name: 'کولر گازی بریز اسمارت ۱۲ هزار', category: 'Climate', type: 'تهویه مطبوع', price: 109900000, old: 124900000, rating: 4.7, reviews: 63, badge: 'جدید', image: 'resources/air-conditioner.svg', desc: 'آرامش کم‌صدا با کنترل هوشمند و مصرف انرژی بهینه.' },
+  { id: 5, name: 'اسپرسوساز استودیو', category: 'Kitchen', type: 'قهوه‌ساز و اسپرسوساز', price: 67900000, old: 74900000, rating: 4.9, reviews: 172, badge: 'انتخاب ویژه', image: 'resources/espresso-machine.svg', desc: 'قهوه‌ای باکیفیت در خانه؛ با کنترل ساده و عصاره‌گیری دقیق.' },
+  { id: 6, name: 'ماشین ظرفشویی کلین‌لاین', category: 'Kitchen', type: 'ماشین ظرفشویی', price: 79900000, old: 89900000, rating: 4.8, reviews: 95, badge: '۱۱٪ تخفیف', image: 'resources/dishwasher.svg', desc: 'همراهی بی‌صدا برای آشپزخانه با چرخه‌های هوشمند و مصرف بهینه آب.' },
+  { id: 7, name: 'تلویزیون هوشمند ویژن OLED ۶۵ اینچ', category: 'Smart home', type: 'تلویزیون', price: 159900000, old: 179900000, rating: 4.8, reviews: 118, badge: 'محدود', image: 'resources/television.svg', desc: 'رنگ‌های زنده، کنتراست سینمایی و تجربه‌ای هوشمند برای تماشای فیلم.' },
+  { id: 8, name: 'فر برقی بخارپز پرسیژن', category: 'Kitchen', type: 'فر و مایکروویو', price: 119900000, old: 139900000, rating: 4.7, reviews: 54, badge: 'جدید', image: 'resources/steam-oven.svg', desc: 'فناوری پخت چندمنظوره برای آماده‌کردن غذاهای خوش‌طعم و سالم.' },
 ];
 
 let activeFilter = 'All';
@@ -75,7 +75,7 @@ function pushNotification(title, body, sendToBrowser = true) {
   notifications = notifications.slice(0, 25);
   renderNotifications();
   if (sendToBrowser && 'Notification' in window && Notification.permission === 'granted') {
-    try { new Notification(title, { body, icon: '/resources/refrigerator.svg' }); } catch (_) {}
+    try { new Notification(title, { body, icon: 'resources/refrigerator.svg' }); } catch (_) {}
   }
 }
 function openNotifications() {
